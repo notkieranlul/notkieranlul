@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.buildingdotdotdot.com"><img src="images/building.svg" height="52" alt="See what I'm building"></a>
   <a href="https://www.linkedin.com/in/kieran-founder/"><img src="images/linkedin.svg" height="52" alt="LinkedIn"></a>
-  <a href="https://x.com/builderkiwi"><img src="images/x.svg" height="52" alt="X: kieranlul"></a>
+  <a href="https://x.com/builderkiwi"><img src="images/x.svg" height="52" alt="X: builderkiwi"></a>
 </p>
 
 <p align="center">
